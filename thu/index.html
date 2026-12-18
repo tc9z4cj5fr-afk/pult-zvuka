@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Thư gửi anh chị</title>
+<meta name="description" content="Hôm nay, tôi có một chuyện riêng muốn chia sẻ và một lời đề nghị muốn gửi đến anh chị. Tôi thật sự rất mong nhận được sự cảm thông và thấu hiểu từ anh chị.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Thư gửi anh chị">
+<meta property="og:description" content="Hôm nay, tôi có một chuyện riêng muốn chia sẻ và một lời đề nghị muốn gửi đến anh chị. Tôi thật sự rất mong nhận được sự cảm thông và thấu hiểu từ anh chị.">
+<meta property="og:url" content="https://tc9z4cj5fr-afk.github.io/pult-zvuka/thu/">
+<meta name="theme-color" content="#f6f1e9">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f1e9;
+    --paper: #fffdf9;
+    --ink: #2b2520;
+    --muted: #7a6e63;
+    --line: #e6ddd0;
+    --accent: #b5532f;
+    --accent-ink: #ffffff;
+    --fs: 19px;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Be Vietnam Pro", -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.7;
+  }
+  .bar {
+    position: sticky; top: 0; z-index: 5;
+    display: flex; gap: 8px; align-items: center; justify-content: space-between;
+    padding: 10px max(14px, env(safe-area-inset-left)) 10px max(14px, env(safe-area-inset-right));
+    background: rgba(246, 241, 233, .92);
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  .size { display: flex; gap: 6px; }
+  button {
+    font: inherit; font-size: 15px; font-weight: 600;
+    border: 1px solid var(--line); background: var(--paper); color: var(--ink);
+    border-radius: 12px; padding: 9px 14px; cursor: pointer;
+    min-height: 42px;
+  }
+  button.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  button:active { transform: translateY(1px); }
+  main { max-width: 680px; margin: 0 auto; padding: 22px 16px 48px; }
+  article {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 26px 22px 30px;
+    box-shadow: 0 1px 2px rgba(0,0,0,.04);
+  }
+  .eyebrow { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 6px; }
+  h1 { font-size: calc(var(--fs) + 7px); line-height: 1.3; margin: 0 0 18px; }
+  article p { font-size: var(--fs); margin: 0 0 1em; }
+  article p:last-child { margin-bottom: 0; }
+  .share {
+    margin-top: 22px; text-align: center;
+    background: var(--paper); border: 1px solid var(--line); border-radius: 18px;
+    padding: 24px 20px 26px;
+  }
+  .share h2 { font-size: 20px; margin: 0 0 6px; }
+  .share p { color: var(--muted); font-size: 16px; margin: 0 0 16px; }
+  .share img { width: 220px; max-width: 70%; height: auto; display: block; margin: 0 auto 16px; border-radius: 10px; }
+  .share .row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  .link { font-size: 13px; color: var(--muted); word-break: break-all; margin-top: 14px; }
+  .toast {
+    position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%) translateY(20px);
+    background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 12px;
+    font-size: 15px; opacity: 0; transition: .2s; pointer-events: none;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+</style>
+</head>
+<body>
+  <div class="bar">
+    <div class="size">
+      <button type="button" id="smaller" aria-label="Chữ nhỏ hơn">A−</button>
+      <button type="button" id="bigger" aria-label="Chữ to hơn">A+</button>
+    </div>
+    <button type="button" class="primary" data-share>Chia sẻ</button>
+  </div>
+  <main>
+    <article>
+      <p class="eyebrow">Thư gửi anh chị</p>
+      <h1>Xin chào anh chị!</h1>
+      <p>Hôm nay, tôi có một chuyện riêng muốn chia sẻ và một lời đề nghị muốn gửi đến anh chị. Tôi thật sự rất mong nhận được sự cảm thông và thấu hiểu từ anh chị.</p>
+      <p>Chắc anh chị vẫn còn nhớ tôi. Trước đây, tôi đã từng sống tại khách sạn mình suốt một năm. Trong khoảng thời gian đó, tôi luôn cố gắng là một người khách có ý thức, sống sạch sẽ, gọn gàng, có trách nhiệm, giữ gìn tài sản của khách sạn và chưa bao giờ gây ra bất kỳ phiền phức nào cho anh chị.</p>
+      <p>Tôi thật sự rất yêu quý khách sạn này cũng như tất cả mọi người đang làm việc tại đây. Ở đây, tôi luôn có cảm giác thân thuộc và thoải mái như đang ở chính ngôi nhà của mình. Đó cũng là lý do vì sao khi cần tìm lại một nơi để ở, tôi đã quyết định quay về đây và ở tại khách sạn mình mấy ngày nay.</p>
+      <p>Tôi xin phép được chia sẻ một chút về hoàn cảnh hiện tại của mình để anh chị có thể hiểu vì sao tôi lại đưa ra một lời đề nghị đặc biệt như vậy.</p>
+      <p>Khoảng một năm rưỡi trước, sau khi rời khách sạn mình, tôi bắt đầu xây dựng một gia đình với một người phụ nữ đã có hai người con riêng. Tôi đã thật lòng yêu thương cô ấy, cố gắng vun đắp hạnh phúc gia đình, chăm lo cho cô ấy và các con, cùng nhau xây dựng một mái ấm.</p>
+      <p>Tiếc rằng cách đây hai tuần, tôi phát hiện ra cô ấy đã có mối quan hệ với người đàn ông khác trong suốt sáu tháng qua. Tôi không thể chấp nhận được chuyện này nên đã thu dọn toàn bộ đồ đạc của mình và rời đi.</p>
+      <p>Mặc dù chúng tôi chưa chính thức đăng ký kết hôn, nhưng đối với tôi, đó thực sự là một gia đình.</p>
+      <p>Vì hiện tại cô ấy không đi làm và còn phải nuôi hai đứa trẻ, nên tôi đã quyết định để lại toàn bộ số tiền tiết kiệm cho cô ấy, để trong vài tháng tới, cô ấy có thể trang trải tiền nhà và lo ăn uống cho các con. Tôi không muốn những đứa trẻ phải chịu thiệt thòi vì chuyện của người lớn.</p>
+      <p>Chính vì vậy mà hiện tại bản thân tôi lại rơi vào hoàn cảnh rất khó khăn về tài chính.</p>
+      <p>Tôi là chuyên gia trong lĩnh vực trí tuệ nhân tạo (AI). Công việc của tôi là ứng dụng trí tuệ nhân tạo để tự động hóa, hệ thống hóa và tối ưu hóa các quy trình hoạt động của doanh nghiệp.</p>
+      <p>Hiện tại, tôi đang thực hiện một số dự án và dự kiến sẽ nhận được tiền thanh toán từ khách hàng vào cuối tháng này hoặc khoảng ngày 10 tháng sau.</p>
+      <p>Khó khăn về tài chính của tôi chỉ là tạm thời. Tuy nhiên, hiện giờ tôi chỉ còn khoảng 10 đô la Mỹ để lo ăn uống. Thỉnh thoảng, tôi cũng nhận thêm một vài công việc nhỏ để kiếm tiền trang trải bữa ăn hằng ngày.</p>
+      <p>Tôi rất mong có thể tiếp tục ở lâu dài tại khách sạn mình. Nếu có thể, tôi rất muốn được quay lại căn phòng 405 ở tầng 4, nơi tôi đã từng ở trước đây.</p>
+      <p>Vì vậy, tôi xin phép được nhờ anh chị trao đổi với ban quản lý hoặc chủ khách sạn để xem liệu khách sạn có thể tạo điều kiện giúp đỡ tôi trong hoàn cảnh này được không.</p>
+      <p>Liệu khách sạn có thể cho phép tôi ở trước và thanh toán tiền phòng vào khoảng ngày 10 tháng sau được không ạ? Ngay khi nhận được tiền từ các dự án, tôi sẽ thanh toán đầy đủ tiền phòng của tháng đầu tiên, đồng thời trả trước luôn tiền phòng của tháng tiếp theo.</p>
+      <p>Để anh chị có thể yên tâm và cũng để thể hiện sự nghiêm túc cũng như thiện chí của mình, tôi sẵn sàng gửi lại khách sạn giữ hộ hộ chiếu của tôi hoặc giấy tờ xe mô tô thể thao của tôi, chiếc xe có giá trị khoảng 34 triệu đồng, để làm tài sản bảo đảm cho việc thanh toán tiền phòng.</p>
+      <p>Nếu khách sạn muốn giữ hộ chiếu thì tôi chỉ có một việc nhỏ xin phép được nói trước. Vào khoảng ngày 20 đến 29 tháng này, tôi cần sang Campuchia một ngày để làm thủ tục xuất nhập cảnh và gia hạn thời gian lưu trú tại Việt Nam (visa run).</p>
+      <p>Khi đó, tôi xin phép được lấy lại hộ chiếu trong một ngày. Tôi sẽ để toàn bộ đồ đạc cá nhân của mình tại khách sạn và ngay sau khi trở về, tôi sẽ gửi lại hộ chiếu cho khách sạn giữ như trước.</p>
+      <p>Tôi hiểu rằng lời đề nghị của mình là một trường hợp đặc biệt và có thể nằm ngoài những quy định thông thường của khách sạn. Thật lòng mà nói, tôi cũng rất ngại khi phải mở lời nhờ anh chị giúp đỡ như thế này.</p>
+      <p>Nhưng hiện tại, tôi thực sự đang ở trong hoàn cảnh không còn đủ tiền để thuê một chỗ ở cho chính mình. Tôi rất lo sợ rằng mình sẽ không còn nơi nào để ở và có thể phải ngủ ngoài đường.</p>
+      <p>Để có thể tiếp tục làm việc, hoàn thành các dự án và nhận được tiền thanh toán, điều tôi cần nhất lúc này chỉ là một nơi để ở và có kết nối Internet.</p>
+      <p>Anh chị đã biết tôi từ lâu. Tôi hy vọng rằng trong suốt một năm sống tại khách sạn mình trước đây, tôi đã phần nào tạo dựng được sự tin tưởng nơi anh chị.</p>
+      <p>Tôi luôn dành rất nhiều tình cảm và sự quý mến cho tất cả mọi người tại khách sạn. Mọi người ở đây đều rất tốt bụng, thân thiện và luôn nhiệt tình giúp đỡ tôi. Chính vì vậy, tôi mới có đủ sự tin tưởng để chia sẻ thật lòng về hoàn cảnh của mình và tìm đến anh chị để nhờ giúp đỡ.</p>
+      <p>Ngoài ra, tôi cũng muốn được đề nghị hỗ trợ khách sạn bằng chính kiến thức và chuyên môn của mình. Biết đâu những kiến thức và kinh nghiệm của tôi trong lĩnh vực trí tuệ nhân tạo (AI) có thể mang lại những giá trị thiết thực cho khách sạn mình.</p>
+      <p>Tôi có thể tìm hiểu cách thức vận hành hiện tại của khách sạn và đề xuất những giải pháp ứng dụng trí tuệ nhân tạo để tự động hóa các công việc hằng ngày, giảm bớt khối lượng công việc cho nhân viên và ban quản lý, nâng cao chất lượng phục vụ khách hàng, tiết kiệm chi phí và nâng cao hiệu quả hoạt động của khách sạn.</p>
+      <p>Nếu anh chị quan tâm, tôi rất sẵn lòng hỗ trợ khách sạn như một cách để bày tỏ lòng biết ơn của mình đối với sự cảm thông và giúp đỡ của anh chị. Hoặc nếu chủ khách sạn và ban quản lý cảm thấy điều này có lợi cho cả hai bên, chúng ta cũng có thể cùng nhau trao đổi về việc sử dụng các dịch vụ chuyên môn của tôi để thay thế một phần hoặc toàn bộ chi phí lưu trú.</p>
+      <p>Tôi sẽ thực sự rất vui nếu có thể đóng góp một điều gì đó hữu ích cho nơi mà tôi vô cùng yêu quý, cũng như cho những người đã luôn đối xử rất tốt với tôi.</p>
+      <p>Anh chị có thể vui lòng chuyển lời đề nghị và hoàn cảnh của tôi đến chủ khách sạn hoặc ban quản lý, xem liệu khách sạn có thể thông cảm và tạo điều kiện giúp tôi vượt qua giai đoạn khó khăn này được không ạ?</p>
+      <p>Nếu nhận được sự giúp đỡ và tin tưởng của anh chị trong lúc này, tôi sẽ vô cùng biết ơn và luôn trân trọng tình cảm đó.</p>
+      <p>Tôi chân thành cảm ơn anh chị đã dành thời gian lắng nghe và xem xét lời đề nghị của tôi.</p>
+    </article>
+
+    <section class="share">
+      <h2>Gửi thư này cho người khác</h2>
+      <p>Bấm nút “Chia sẻ” để gửi đường link qua Zalo, Messenger hoặc tin nhắn. Hoặc để người khác quét mã QR này bằng camera điện thoại.</p>
+      <img src="qr.png" alt="Mã QR mở thư này" width="440" height="440">
+      <div class="row">
+        <button type="button" class="primary" data-share>Chia sẻ</button>
+        <button type="button" id="copyLink">Sao chép đường link</button>
+        <button type="button" id="copyText">Sao chép nội dung thư</button>
+      </div>
+      <div class="link">https://tc9z4cj5fr-afk.github.io/pult-zvuka/thu/</div>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  const PAGE_URL = "https://tc9z4cj5fr-afk.github.io/pult-zvuka/thu/";
+  const LETTER = "Xin chào anh chị!\n\nHôm nay, tôi có một chuyện riêng muốn chia sẻ và một lời đề nghị muốn gửi đến anh chị. Tôi thật sự rất mong nhận được sự cảm thông và thấu hiểu từ anh chị.\n\nChắc anh chị vẫn còn nhớ tôi. Trước đây, tôi đã từng sống tại khách sạn mình suốt một năm. Trong khoảng thời gian đó, tôi luôn cố gắng là một người khách có ý thức, sống sạch sẽ, gọn gàng, có trách nhiệm, giữ gìn tài sản của khách sạn và chưa bao giờ gây ra bất kỳ phiền phức nào cho anh chị.\n\nTôi thật sự rất yêu quý khách sạn này cũng như tất cả mọi người đang làm việc tại đây. Ở đây, tôi luôn có cảm giác thân thuộc và thoải mái như đang ở chính ngôi nhà của mình. Đó cũng là lý do vì sao khi cần tìm lại một nơi để ở, tôi đã quyết định quay về đây và ở tại khách sạn mình mấy ngày nay.\n\nTôi xin phép được chia sẻ một chút về hoàn cảnh hiện tại của mình để anh chị có thể hiểu vì sao tôi lại đưa ra một lời đề nghị đặc biệt như vậy.\n\nKhoảng một năm rưỡi trước, sau khi rời khách sạn mình, tôi bắt đầu xây dựng một gia đình với một người phụ nữ đã có hai người con riêng. Tôi đã thật lòng yêu thương cô ấy, cố gắng vun đắp hạnh phúc gia đình, chăm lo cho cô ấy và các con, cùng nhau xây dựng một mái ấm.\n\nTiếc rằng cách đây hai tuần, tôi phát hiện ra cô ấy đã có mối quan hệ với người đàn ông khác trong suốt sáu tháng qua. Tôi không thể chấp nhận được chuyện này nên đã thu dọn toàn bộ đồ đạc của mình và rời đi.\n\nMặc dù chúng tôi chưa chính thức đăng ký kết hôn, nhưng đối với tôi, đó thực sự là một gia đình.\n\nVì hiện tại cô ấy không đi làm và còn phải nuôi hai đứa trẻ, nên tôi đã quyết định để lại toàn bộ số tiền tiết kiệm cho cô ấy, để trong vài tháng tới, cô ấy có thể trang trải tiền nhà và lo ăn uống cho các con. Tôi không muốn những đứa trẻ phải chịu thiệt thòi vì chuyện của người lớn.\n\nChính vì vậy mà hiện tại bản thân tôi lại rơi vào hoàn cảnh rất khó khăn về tài chính.\n\nTôi là chuyên gia trong lĩnh vực trí tuệ nhân tạo (AI). Công việc của tôi là ứng dụng trí tuệ nhân tạo để tự động hóa, hệ thống hóa và tối ưu hóa các quy trình hoạt động của doanh nghiệp.\n\nHiện tại, tôi đang thực hiện một số dự án và dự kiến sẽ nhận được tiền thanh toán từ khách hàng vào cuối tháng này hoặc khoảng ngày 10 tháng sau.\n\nKhó khăn về tài chính của tôi chỉ là tạm thời. Tuy nhiên, hiện giờ tôi chỉ còn khoảng 10 đô la Mỹ để lo ăn uống. Thỉnh thoảng, tôi cũng nhận thêm một vài công việc nhỏ để kiếm tiền trang trải bữa ăn hằng ngày.\n\nTôi rất mong có thể tiếp tục ở lâu dài tại khách sạn mình. Nếu có thể, tôi rất muốn được quay lại căn phòng 405 ở tầng 4, nơi tôi đã từng ở trước đây.\n\nVì vậy, tôi xin phép được nhờ anh chị trao đổi với ban quản lý hoặc chủ khách sạn để xem liệu khách sạn có thể tạo điều kiện giúp đỡ tôi trong hoàn cảnh này được không.\n\nLiệu khách sạn có thể cho phép tôi ở trước và thanh toán tiền phòng vào khoảng ngày 10 tháng sau được không ạ? Ngay khi nhận được tiền từ các dự án, tôi sẽ thanh toán đầy đủ tiền phòng của tháng đầu tiên, đồng thời trả trước luôn tiền phòng của tháng tiếp theo.\n\nĐể anh chị có thể yên tâm và cũng để thể hiện sự nghiêm túc cũng như thiện chí của mình, tôi sẵn sàng gửi lại khách sạn giữ hộ hộ chiếu của tôi hoặc giấy tờ xe mô tô thể thao của tôi, chiếc xe có giá trị khoảng 34 triệu đồng, để làm tài sản bảo đảm cho việc thanh toán tiền phòng.\n\nNếu khách sạn muốn giữ hộ chiếu thì tôi chỉ có một việc nhỏ xin phép được nói trước. Vào khoảng ngày 20 đến 29 tháng này, tôi cần sang Campuchia một ngày để làm thủ tục xuất nhập cảnh và gia hạn thời gian lưu trú tại Việt Nam (visa run).\n\nKhi đó, tôi xin phép được lấy lại hộ chiếu trong một ngày. Tôi sẽ để toàn bộ đồ đạc cá nhân của mình tại khách sạn và ngay sau khi trở về, tôi sẽ gửi lại hộ chiếu cho khách sạn giữ như trước.\n\nTôi hiểu rằng lời đề nghị của mình là một trường hợp đặc biệt và có thể nằm ngoài những quy định thông thường của khách sạn. Thật lòng mà nói, tôi cũng rất ngại khi phải mở lời nhờ anh chị giúp đỡ như thế này.\n\nNhưng hiện tại, tôi thực sự đang ở trong hoàn cảnh không còn đủ tiền để thuê một chỗ ở cho chính mình. Tôi rất lo sợ rằng mình sẽ không còn nơi nào để ở và có thể phải ngủ ngoài đường.\n\nĐể có thể tiếp tục làm việc, hoàn thành các dự án và nhận được tiền thanh toán, điều tôi cần nhất lúc này chỉ là một nơi để ở và có kết nối Internet.\n\nAnh chị đã biết tôi từ lâu. Tôi hy vọng rằng trong suốt một năm sống tại khách sạn mình trước đây, tôi đã phần nào tạo dựng được sự tin tưởng nơi anh chị.\n\nTôi luôn dành rất nhiều tình cảm và sự quý mến cho tất cả mọi người tại khách sạn. Mọi người ở đây đều rất tốt bụng, thân thiện và luôn nhiệt tình giúp đỡ tôi. Chính vì vậy, tôi mới có đủ sự tin tưởng để chia sẻ thật lòng về hoàn cảnh của mình và tìm đến anh chị để nhờ giúp đỡ.\n\nNgoài ra, tôi cũng muốn được đề nghị hỗ trợ khách sạn bằng chính kiến thức và chuyên môn của mình. Biết đâu những kiến thức và kinh nghiệm của tôi trong lĩnh vực trí tuệ nhân tạo (AI) có thể mang lại những giá trị thiết thực cho khách sạn mình.\n\nTôi có thể tìm hiểu cách thức vận hành hiện tại của khách sạn và đề xuất những giải pháp ứng dụng trí tuệ nhân tạo để tự động hóa các công việc hằng ngày, giảm bớt khối lượng công việc cho nhân viên và ban quản lý, nâng cao chất lượng phục vụ khách hàng, tiết kiệm chi phí và nâng cao hiệu quả hoạt động của khách sạn.\n\nNếu anh chị quan tâm, tôi rất sẵn lòng hỗ trợ khách sạn như một cách để bày tỏ lòng biết ơn của mình đối với sự cảm thông và giúp đỡ của anh chị. Hoặc nếu chủ khách sạn và ban quản lý cảm thấy điều này có lợi cho cả hai bên, chúng ta cũng có thể cùng nhau trao đổi về việc sử dụng các dịch vụ chuyên môn của tôi để thay thế một phần hoặc toàn bộ chi phí lưu trú.\n\nTôi sẽ thực sự rất vui nếu có thể đóng góp một điều gì đó hữu ích cho nơi mà tôi vô cùng yêu quý, cũng như cho những người đã luôn đối xử rất tốt với tôi.\n\nAnh chị có thể vui lòng chuyển lời đề nghị và hoàn cảnh của tôi đến chủ khách sạn hoặc ban quản lý, xem liệu khách sạn có thể thông cảm và tạo điều kiện giúp tôi vượt qua giai đoạn khó khăn này được không ạ?\n\nNếu nhận được sự giúp đỡ và tin tưởng của anh chị trong lúc này, tôi sẽ vô cùng biết ơn và luôn trân trọng tình cảm đó.\n\nTôi chân thành cảm ơn anh chị đã dành thời gian lắng nghe và xem xét lời đề nghị của tôi.";
+  const toastEl = document.getElementById('toast');
+  let toastTimer;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
+  }
+  async function copy(text, okMsg) {
+    try {
+      await navigator.clipboard.writeText(text);
+      toast(okMsg);
+    } catch (e) {
+      const ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast(okMsg); }
+      catch (e2) { toast('Không sao chép được'); }
+      ta.remove();
+    }
+  }
+  document.querySelectorAll('[data-share]').forEach(btn => btn.addEventListener('click', async () => {
+    if (navigator.share) {
+      try { await navigator.share({ title: 'Thư gửi anh chị', url: PAGE_URL }); } catch (e) {}
+    } else {
+      copy(PAGE_URL, 'Đã sao chép đường link');
+    }
+  }));
+  document.getElementById('copyLink').addEventListener('click', () => copy(PAGE_URL, 'Đã sao chép đường link'));
+  document.getElementById('copyText').addEventListener('click', () => copy(LETTER, 'Đã sao chép nội dung thư'));
+
+  const root = document.documentElement;
+  let fs = 19;
+  try { const saved = parseInt(localStorage.getItem('thu-fs'), 10); if (saved) fs = saved; } catch (e) {}
+  function applyFs() {
+    root.style.setProperty('--fs', fs + 'px');
+    try { localStorage.setItem('thu-fs', String(fs)); } catch (e) {}
+  }
+  applyFs();
+  document.getElementById('bigger').addEventListener('click', () => { fs = Math.min(28, fs + 2); applyFs(); });
+  document.getElementById('smaller').addEventListener('click', () => { fs = Math.max(15, fs - 2); applyFs(); });
+</script>
+</body>
+</html>
